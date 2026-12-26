@@ -1,424 +1,872 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <title>ASCENSION | Websites That Work for Your Business</title>
     <meta
       name="description"
-      content="Anthony — Software Engineer building thoughtful digital experiences."
+      content="Professional websites for local service businesses, designed, hosted and managed for one predictable monthly fee."
     />
 
-    <meta name="theme-color" content="#08090c" />
-
-    <title>Anthony | Software Engineer</title>
-
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="/portfolio/css/global.css" />
-
-    <!-- JavaScript -->
-    <script src="/portfolio/js/script.js" defer></script>
   </head>
 
   <body>
-    <main>
-      <header class="header">
-        <nav class="navbar container" aria-label="Main navigation">
-          <a href="#home" class="nav-brand">
-            <span class="brand-name">ANTHONY<span>.</span></span>
+    <!-- ASCENSION INTRO ANIMATION -->
+    <div class="intro-screen" id="intro-screen">
+      <div class="intro-name" id="intro-name">ASCENSION</div>
+
+      <div class="intro-logo">
+        <svg
+          class="intro-logo-svg"
+          viewBox="0 0 100 72"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <!-- Logo outline -->
+          <path class="logo-outline" d="M0 72 H100 V0 H70 V30 H40 V50 H0 Z" />
+
+          <!-- Logo fill -->
+          <path class="logo-fill" d="M0 72 H100 V0 H70 V30 H40 V50 H0 Z" />
+        </svg>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="brand" aria-label="Ascension home">
+          <svg
+            class="brand-icon"
+            viewBox="0 0 100 72"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M0 72 H100 V0 H70 V30 H40 V50 H0 Z" />
+          </svg>
+        </a>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#how-it-works">How it works</a>
+          <a href="#demos">Demos</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch colour theme"
+            data-theme-toggle
+          >
+            <i data-lucide="moon" class="theme-icon"></i>
+          </button>
+
+          <a href="#contact" class="button button-small">
+            Get started
+            <i data-lucide="arrow-up-right"></i>
           </a>
-
-          <ul class="nav-links" id="nav-links">
-            <li><a href="#home" class="nav-link active">Home</a></li>
-            <li><a href="#work" class="nav-link">Work</a></li>
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-          </ul>
-
-          <a href="#contact" class="nav-contact"> Let's talk <span>↗</span> </a>
 
           <button
             class="menu-toggle"
             id="menu-toggle"
-            aria-label="Toggle navigation"
+            type="button"
+            aria-label="Open navigation menu"
             aria-expanded="false"
-            aria-controls="nav-links"
           >
             <span></span>
             <span></span>
           </button>
-        </nav>
-      </header>
-    </main>
-
-    <section class="hero container" id="home">
-      <div class="hero-content">
-        <div class="hero-status">
-          <span class="status-dot"></span>
-          <span>SOFTWARE ENGINEERING STUDENT & DEVELOPER</span>
         </div>
+      </nav>
+    </header>
 
-        <h1>
-          Building digital
-          <span class="hero-highlight">experiences</span>
-          that make an impact.
-        </h1>
+    <main>
+      <!-- HERO -->
+      <section class="hero container" id="home">
+        <div class="hero-content">
+          <h1>Your business deserves a better website.</h1>
 
-        <p class="hero-description">
-          I'm Anthony. I design and develop modern websites, combining
-          thoughtful design with functional code to create meaningful digital
-          experiences.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#work" class="hero-btn-primary">
-            Explore my work <span>↗</span>
-          </a>
-
-          <a href="#contact" class="hero-btn-secondary"> Get in touch </a>
-        </div>
-      </div>
-
-      <div class="hero-bottom">
-        <span>BASED IN NIGERIA</span>
-
-        <a href="#work"> SCROLL TO EXPLORE <span>↓</span> </a>
-
-        <span>DESIGN · DEVELOPMENT</span>
-      </div>
-    </section>
-
-    <section class="work-section container" id="work">
-      <div class="section-heading">
-        <div>
-          <span class="section-label">SELECTED WORK</span>
-          <h2>Things I've <span>built.</span></h2>
-        </div>
-
-        <p>
-          A collection of projects where design meets thoughtful development.
-        </p>
-      </div>
-
-      <!-- PROJECT CATEGORY TABS -->
-      <div class="project-tabs" role="tablist" aria-label="Project categories">
-        <button
-          class="project-tab active"
-          id="mock-tab"
-          role="tab"
-          aria-selected="true"
-          aria-controls="mock-projects"
-        >
-          Mock Projects <span>02</span>
-        </button>
-
-        <button
-          class="project-tab"
-          id="real-tab"
-          role="tab"
-          aria-selected="false"
-          aria-controls="real-projects"
-          tabindex="-1"
-        >
-          Real Projects <span>00</span>
-        </button>
-      </div>
-
-      <!-- MOCK PROJECTS -->
-      <div
-        class="project-panel active"
-        id="mock-projects"
-        role="tabpanel"
-        aria-labelledby="mock-tab"
-      >
-        <div class="projects-viewport">
-          <div class="projects-track">
-            <!-- NORTHSTAR -->
-            <article class="project-card project-slide">
-              <a
-                href="/projects/Northstar Advisory/index.html"
-                class="project-preview northstar-preview"
-              >
-                <img
-                  src="/portfolio/assets/images/northstar-preview.png"
-                  alt="Northstar Advisory website preview"
-                />
-                <span class="preview-link">View project ↗</span>
-              </a>
-
-              <div class="project-info">
-                <div>
-                  <span class="project-category">BUSINESS WEBSITE</span>
-                  <h3>Northstar Advisory</h3>
-                  <p>
-                    A modern digital presence for a business strategy and
-                    consulting firm.
-                  </p>
-                </div>
-
-                <span class="project-number">01</span>
-              </div>
-
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-              </div>
-            </article>
-
-            <!-- ARCWELL DIGITAL -->
-            <article class="project-card project-slide">
-              <a
-                href="/projects/KIVO/index.html"
-                class="project-preview arcwell-preview"
-              >
-                <img
-                  src="/portfolio/assets/images/arcwell-digital-preview.png"
-                  alt="Arcwell Digital website preview"
-                />
-                <span class="preview-link">View project ↗</span>
-              </a>
-
-              <div class="project-info">
-                <div>
-                  <span class="project-category">
-                    TECHNOLOGY & DIGITAL TRANSFORMATION CONSULTING
-                  </span>
-                  <h3>Arcwell Digital</h3>
-                  <p>
-                    Helping ambitious businesses modernise their operations,
-                    adopt the right technologies and build smarter digital
-                    systems.
-                  </p>
-                </div>
-
-                <span class="project-number">02</span>
-              </div>
-
-              <div class="project-tags">
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-              </div>
-            </article>
-          </div>
-        </div>
-
-        <!-- PROJECT CONTROLS -->
-        <div class="project-controls">
-          <span class="project-progress">
-            <span class="current-project">01</span>
-            <span class="progress-divider">/</span>
-            <span class="total-projects">02</span>
-          </span>
-
-          <div class="project-navigation">
-            <button class="project-prev" aria-label="Previous project">
-              ←
-            </button>
-
-            <button class="project-next" aria-label="Next project">→</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- REAL PROJECTS -->
-      <div
-        class="project-panel"
-        id="real-projects"
-        role="tabpanel"
-        aria-labelledby="real-tab"
-        hidden
-      >
-        <div class="real-projects-empty">
-          <span class="empty-number">00</span>
-          <h3>Real projects are on the way.</h3>
-          <p>
-            This space is reserved for websites and digital products built for
-            real clients.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section container" id="about">
-      <div class="about-layout">
-        <div class="about-heading">
-          <span class="section-label">A LITTLE ABOUT ME</span>
-          <h2>Curious by nature.<br /><span>Builder by choice.</span></h2>
-        </div>
-
-        <div class="about-content">
-          <p class="about-intro">
-            I'm Anthony, a Software Engineering student and developer based in
-            Nigeria.
+          <p class="hero-description">
+            A professional website, designed, hosted and managed for one
+            predictable monthly fee. No technical headaches. No massive upfront
+            costs. Just a better way to get your business online.
           </p>
 
-          <p>
-            I enjoy turning ideas into functional, thoughtfully designed digital
-            experiences. My focus is on frontend development, building websites
-            that look good, work smoothly and solve real problems.
+          <div class="hero-actions">
+            <a href="#pricing" class="button">
+              View plans
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <a href="#demos" class="button button-secondary"> Explore demos </a>
+          </div>
+
+          <p class="hero-note">
+            <span></span>
+            Built for businesses that want to grow.
           </p>
-
-          <p>
-            I'm constantly learning, experimenting and improving my craft
-            through practical projects and hands-on experience.
-          </p>
-
-          <div class="about-details">
-            <div class="about-detail">
-              <span>LOCATION</span>
-              <strong>Nigeria</strong>
-            </div>
-
-            <div class="about-detail">
-              <span>FOCUS</span>
-              <strong>Frontend Development</strong>
-            </div>
-
-            <div class="about-detail">
-              <span>CURRENTLY</span>
-              <strong>Learning & Building</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills-section container" id="skills">
-      <div class="skills-heading">
-        <span class="section-label">MY TOOLKIT</span>
-        <h2>What I <span>work with.</span></h2>
-        <p>The technologies and tools I use to bring digital ideas to life.</p>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card">
-          <span class="skill-symbol">01</span>
-          <div>
-            <h3>HTML</h3>
-            <p>Semantic structure & accessibility</p>
-          </div>
-          <span class="skill-arrow">↗</span>
         </div>
 
-        <div class="skill-card">
-          <span class="skill-symbol">02</span>
-          <div>
-            <h3>CSS</h3>
-            <p>Layouts, styling & responsive design</p>
-          </div>
-          <span class="skill-arrow">↗</span>
+        <div class="hero-bottom">
+          <span>DESIGNED FOR LOCAL BUSINESSES</span>
+          <span>WEBSITE AS A SERVICE</span>
         </div>
+      </section>
 
-        <div class="skill-card">
-          <span class="skill-symbol">03</span>
-          <div>
-            <h3>JavaScript</h3>
-            <p>Interactivity & dynamic functionality</p>
-          </div>
-          <span class="skill-arrow">↗</span>
-        </div>
+      <!-- More sections will be added here -->
 
-        <div class="skill-card">
-          <span class="skill-symbol">04</span>
-          <div>
-            <h3>Git & GitHub</h3>
-            <p>Version control & collaboration</p>
-          </div>
-          <span class="skill-arrow">↗</span>
-        </div>
-
-        <div class="skill-card">
-          <span class="skill-symbol">05</span>
-          <div>
-            <h3>VS Code</h3>
-            <p>My development environment</p>
-          </div>
-          <span class="skill-arrow">↗</span>
-        </div>
-        <div class="skill-card">
-          <span class="skill-symbol">06</span>
-          <div>
-            <h3>Vercel</h3>
-            <p>Deployment & hosting</p>
-          </div>
-          <span class="skill-arrow">↗</span>
-        </div>
-
-        <div class="skill-card">
-          <span class="skill-symbol">07</span>
-          <div>
-            <h3>Supabase</h3>
-            <p>Backend services & databases</p>
-          </div>
-          <span class="skill-arrow">↗</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section container" id="contact">
-      <div class="contact-layout">
-        <!-- LEFT: CONTACT INFORMATION -->
-        <div class="contact-info">
-          <span class="section-label">GET IN TOUCH</span>
+      <!-- PROBLEM / SOLUTION -->
+      <section class="comparison-section container" id="why-waas">
+        <div class="section-heading">
+          <span class="section-label">01 / THE DIFFERENCE</span>
 
           <h2>
-            Have a project
-            <span>in mind?</span>
+            Getting a website shouldn't be
+            <span>this complicated.</span>
           </h2>
 
-          <p class="contact-description">
-            Have an idea, need a website, or want to discuss an opportunity?
-            Send me a message. I'd be happy to hear about it.
+          <p>
+            You have a business to run. Managing a website shouldn't become
+            another full-time responsibility.
           </p>
+        </div>
 
-          <div class="contact-direct">
-            <span class="contact-direct-label">PREFER EMAIL?</span>
+        <div class="comparison-grid">
+          <article class="comparison-item">
+            <div class="comparison-icon">
+              <i data-lucide="building-2"></i>
+            </div>
 
-            <a href="mailto:info.anth0ny.waas@gmail.com">
-              info.anth0ny.waas@gmail.com
-              <span>↗</span>
+            <h3>Traditional agencies</h3>
+
+            <p>
+              Large upfront payments, lengthy processes and additional costs
+              whenever you need something changed.
+            </p>
+
+            <span class="comparison-tag">EXPENSIVE TO START</span>
+          </article>
+
+          <article class="comparison-item">
+            <div class="comparison-icon">
+              <i data-lucide="wrench"></i>
+            </div>
+
+            <h3>DIY website builders</h3>
+
+            <p>
+              You get the tools, but the design, setup, maintenance and
+              troubleshooting are still your responsibility.
+            </p>
+
+            <span class="comparison-tag">YOU DO THE WORK</span>
+          </article>
+
+          <article class="comparison-item comparison-highlight">
+            <div class="comparison-icon">
+              <i data-lucide="layers"></i>
+            </div>
+
+            <h3>The WAAS model</h3>
+
+            <p>
+              A professionally built website with hosting and ongoing management
+              bundled into one predictable monthly payment.
+            </p>
+
+            <span class="comparison-tag">BUILT & MANAGED FOR YOU</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- WHAT'S INCLUDED -->
+      <section class="features-section container" id="features">
+        <div class="features-header">
+          <div class="features-intro">
+            <span class="section-label">02 / WHAT YOU GET</span>
+
+            <h2>
+              Everything your website needs.
+              <span>Nothing you need to manage.</span>
+            </h2>
+          </div>
+
+          <p>
+            From the initial design to ongoing maintenance, we handle the
+            technical side so you can concentrate on your business.
+          </p>
+        </div>
+
+        <div class="features-list">
+          <article class="feature-item">
+            <span class="feature-number">01</span>
+
+            <div class="feature-content">
+              <h3>Custom website design</h3>
+              <p>
+                A website designed around your business, services and customers.
+                No generic templates that make every business look the same.
+              </p>
+            </div>
+
+            <i data-lucide="monitor-smartphone"></i>
+          </article>
+
+          <article class="feature-item">
+            <span class="feature-number">02</span>
+
+            <div class="feature-content">
+              <h3>Hosting & security</h3>
+              <p>
+                We handle website hosting, SSL configuration and the technical
+                essentials that keep your website accessible.
+              </p>
+            </div>
+
+            <i data-lucide="shield-check"></i>
+          </article>
+
+          <article class="feature-item">
+            <span class="feature-number">03</span>
+
+            <div class="feature-content">
+              <h3>Ongoing website maintenance</h3>
+              <p>
+                Need to update your opening hours, replace an image or change
+                some information? We take care of small website updates.
+              </p>
+            </div>
+
+            <i data-lucide="refresh-cw"></i>
+          </article>
+
+          <article class="feature-item">
+            <span class="feature-number">04</span>
+
+            <div class="feature-content">
+              <h3>Mobile-friendly experience</h3>
+              <p>
+                Your website adapts to phones, tablets and desktops, making it
+                easier for customers to browse your business.
+              </p>
+            </div>
+
+            <i data-lucide="smartphone"></i>
+          </article>
+
+          <article class="feature-item">
+            <span class="feature-number">05</span>
+
+            <div class="feature-content">
+              <h3>Lead capture</h3>
+              <p>
+                Clear calls to action and contact options that make it easier
+                for potential customers to reach your business.
+              </p>
+            </div>
+
+            <i data-lucide="messages-square"></i>
+          </article>
+
+          <article class="feature-item">
+            <span class="feature-number">06</span>
+
+            <div class="feature-content">
+              <h3>Performance optimisation</h3>
+              <p>
+                Attention to loading speed, accessibility and search-friendly
+                structure to give visitors a smoother experience.
+              </p>
+            </div>
+
+            <i data-lucide="gauge"></i>
+          </article>
+        </div>
+      </section>
+
+      <!-- LIVE DEMOS -->
+      <section class="demos-section container" id="demos">
+        <div class="demos-header">
+          <div>
+            <span class="section-label">03 / SELECTED WORK</span>
+
+            <h2>
+              See what your website
+              <span>could look like.</span>
+            </h2>
+          </div>
+
+          <p>
+            Explore a few examples of what we can create for businesses looking
+            to establish a stronger online presence.
+          </p>
+        </div>
+
+        <div class="demos-grid">
+          <!-- NORTHSTAR -->
+          <article class="demo-item">
+            <a
+              href="/projects/Northstar%20Advisory/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="demo-preview"
+              aria-label="Explore Northstar Advisory demo"
+            >
+              <img
+                src="/portfolio/assets/images/northstar-preview.png"
+                alt="Northstar Advisory website preview"
+                loading="lazy"
+              />
+
+              <span class="demo-preview-action">
+                <i data-lucide="arrow-up-right"></i>
+              </span>
+            </a>
+
+            <div class="demo-info">
+              <div>
+                <span class="demo-category">ADVISORY / CONSULTING</span>
+                <h3>Northstar Advisory</h3>
+                <p>
+                  A sophisticated digital presence for a strategy and business
+                  advisory firm.
+                </p>
+              </div>
+
+              <a
+                href="/projects/Northstar%20Advisory/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="demo-link"
+              >
+                View live demo
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- ARCWELL DIGITALS -->
+          <article class="demo-item">
+            <a
+              href="/projects/Arcwell Digitals/index.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="demo-preview"
+              aria-label="Explore Arcwell Digitals demo"
+            >
+              <img
+                src="/portfolio/assets/images/arcwell-digital-preview.png"
+                alt="Arcwell Digitals website preview"
+                loading="lazy"
+              />
+
+              <span class="demo-preview-action">
+                <i data-lucide="arrow-up-right"></i>
+              </span>
+            </a>
+
+            <div class="demo-info">
+              <div>
+                <span class="demo-category">DIGITAL SERVICES</span>
+                <h3>Arcwell Digitals</h3>
+                <p>
+                  A modern digital presence designed to communicate services,
+                  build credibility and attract potential customers.
+                </p>
+              </div>
+
+              <a
+                href="/projects/Arcwell Digitals/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="demo-link"
+              >
+                View live demo
+                <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="demos-footer">
+          <span>DESIGN EXAMPLES</span>
+          <span>BUILT WITH PURPOSE</span>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="process-section container" id="how-it-works">
+        <div class="process-header">
+          <div>
+            <span class="section-label">04 / THE PROCESS</span>
+
+            <h2>
+              From idea to online.
+              <span>Without the hassle.</span>
+            </h2>
+          </div>
+
+          <p>
+            No complicated technical process. Just a few straightforward steps
+            to get your business online.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <div class="process-step-top">
+              <span class="process-number">01</span>
+              <i data-lucide="clipboard-list"></i>
+            </div>
+
+            <h3>Choose your plan</h3>
+
+            <p>
+              Pick the subscription that fits your business and tell us what you
+              need from your website.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <div class="process-step-top">
+              <span class="process-number">02</span>
+              <i data-lucide="palette"></i>
+            </div>
+
+            <h3>We build your website</h3>
+
+            <p>
+              We design and develop your website around your business, services
+              and brand identity.
+            </p>
+          </article>
+
+          <article class="process-step">
+            <div class="process-step-top">
+              <span class="process-number">03</span>
+              <i data-lucide="rocket"></i>
+            </div>
+
+            <h3>Review & launch</h3>
+
+            <p>
+              Review the finished website, request any agreed adjustments and
+              get ready to welcome visitors online.
+            </p>
+          </article>
+        </div>
+
+        <div class="process-footer">
+          <p>THOUGHTFUL DESIGN. STRAIGHTFORWARD DELIVERY.</p>
+
+          <a href="#contact" class="process-cta">
+            Start your project
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </section>
+
+      <!-- PRICING -->
+      <section class="pricing-section container" id="pricing">
+        <div class="section-heading">
+          <span class="section-label">05 / SIMPLE PRICING</span>
+          <h2>One website. <span>One predictable payment.</span></h2>
+          <p>
+            Choose a plan that works for your business. We handle the website,
+            hosting and ongoing maintenance.
+          </p>
+        </div>
+
+        <div class="pricing-management-control">
+          <div class="management-copy">
+            <span class="management-label">CHOOSE YOUR PREFERENCE</span>
+            <p id="management-description">
+              We build, host and manage your website through a predictable
+              monthly subscription.
+            </p>
+          </div>
+
+          <label class="management-toggle">
+            <span class="toggle-label">Monthly management</span>
+
+            <input
+              type="checkbox"
+              id="management-toggle"
+              checked
+              aria-describedby="management-description"
+            />
+
+            <span class="toggle-track" aria-hidden="true">
+              <span class="toggle-thumb"></span>
+            </span>
+          </label>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- STARTER PLAN -->
+          <article class="pricing-card">
+            <div class="pricing-card-top">
+              <span class="pricing-name">STARTER</span>
+              <p class="pricing-description">
+                Everything you need to establish a professional online presence.
+              </p>
+
+              <div class="pricing-price">
+                <span
+                  class="price-amount"
+                  data-managed-price="₦15,000"
+                  data-onetime-price="₦90,000"
+                  >₦15,000</span
+                >
+
+                <span
+                  class="price-period"
+                  data-managed-period="/ month"
+                  data-onetime-period="one-time"
+                  >/ month</span
+                >
+              </div>
+
+              <p class="setup-fee">₦75,000 one-time setup fee</p>
+
+              <a
+                href="#contact"
+                class="button button-secondary pricing-button"
+                data-plan="Starter"
+              >
+                Get started <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features">
+              <span class="pricing-includes">WHAT'S INCLUDED</span>
+
+              <ul>
+                <li><i data-lucide="check"></i> Up to 3 website pages</li>
+                <li><i data-lucide="check"></i> Custom website design</li>
+                <li>
+                  <i data-lucide="check"></i> Mobile-responsive development
+                </li>
+                <li>
+                  <i data-lucide="check"></i> Contact form & WhatsApp
+                  integration
+                </li>
+                <li><i data-lucide="check"></i> Basic SEO setup</li>
+                <li data-management-only>
+                  <i data-lucide="check"></i> Managed hosting & SSL
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> 1 small content update monthly
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> Technical maintenance
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- GROWTH PLAN -->
+          <article class="pricing-card pricing-featured">
+            <div class="popular-badge">MOST POPULAR</div>
+
+            <div class="pricing-card-top">
+              <span class="pricing-name">GROWTH</span>
+              <p class="pricing-description">
+                A more complete website experience designed to help your
+                business generate enquiries.
+              </p>
+
+              <div class="pricing-price">
+                <span
+                  class="price-amount"
+                  data-managed-price="₦30,000"
+                  data-onetime-price="₦180,000"
+                  >₦30,000</span
+                >
+
+                <span
+                  class="price-period"
+                  data-managed-period="/ month"
+                  data-onetime-period="one-time"
+                  >/ month</span
+                >
+              </div>
+
+              <p class="setup-fee">₦150,000 one-time setup fee</p>
+
+              <a
+                href="#contact"
+                class="button pricing-button"
+                data-plan="Growth"
+              >
+                Get started <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features">
+              <span class="pricing-includes">EVERYTHING IN STARTER, PLUS</span>
+
+              <ul>
+                <li><i data-lucide="check"></i> Up to 6 website pages</li>
+                <li><i data-lucide="check"></i> Enhanced lead capture</li>
+                <li><i data-lucide="check"></i> Additional contact options</li>
+                <li><i data-lucide="check"></i> More detailed SEO setup</li>
+                <li data-management-only>
+                  <i data-lucide="check"></i> Managed hosting & SSL
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> 3 small content updates monthly
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> Monthly website review
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> Priority update requests
+                </li>
+
+                <li data-management-only>
+                  <i data-lucide="check"></i> Technical maintenance
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- CUSTOM PLAN -->
+          <article class="pricing-card">
+            <div class="pricing-card-top">
+              <span class="pricing-name">CUSTOM</span>
+              <p class="pricing-description">
+                For businesses that need something beyond our standard packages.
+              </p>
+
+              <div class="pricing-price">
+                <span class="price-amount">Let's talk</span>
+              </div>
+
+              <p class="custom-pricing-note">
+                Pricing based on project requirements
+              </p>
+
+              <a
+                href="#contact"
+                class="button button-secondary pricing-button"
+                data-plan="Custom"
+              >
+                Request a quote <i data-lucide="arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="pricing-divider"></div>
+
+            <div class="pricing-features">
+              <span class="pricing-includes">BUILT AROUND YOUR NEEDS</span>
+
+              <ul>
+                <li><i data-lucide="check"></i> Custom website requirements</li>
+                <li><i data-lucide="check"></i> Additional website pages</li>
+                <li><i data-lucide="check"></i> Booking system integration</li>
+                <li><i data-lucide="check"></i> Advanced functionality</li>
+                <li><i data-lucide="check"></i> Third-party integrations</li>
+                <li><i data-lucide="check"></i> Tailored management plan</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <p class="pricing-note">
+          Domain registration, renewal and paid third-party services may incur
+          additional costs. Final project scope and pricing are confirmed before
+          work begins.
+        </p>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq-section container" id="faq">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <span class="section-label">06 / GOT QUESTIONS?</span>
+
+            <h2>
+              A few things
+              <span>you might want to know.</span>
+            </h2>
+
+            <p>
+              Still unsure about how everything works? Here are answers to some
+              common questions.
+            </p>
+
+            <a href="#contact" class="faq-contact-link">
+              Have another question?
+              <span>Get in touch</span>
+              <i data-lucide="arrow-up-right"></i>
             </a>
           </div>
 
-          <div class="contact-availability">
-            <span class="status-dot"></span>
-            OPEN TO PROJECTS & OPPORTUNITIES
+          <div class="faq-list">
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>What exactly is Website as a Service?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  Website as a Service (WaaS) is a subscription model where we
+                  build, host and maintain your website for a recurring monthly
+                  payment instead of charging a large upfront development fee.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Do I need to buy a domain separately?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  Your business can use an existing domain or register a new
+                  one. Domain registration and renewal costs are discussed
+                  separately before your project begins.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Can I request changes after my website launches?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  Yes. Your subscription includes ongoing website maintenance
+                  and agreed small content updates. Larger redesigns or
+                  additional functionality may require a separate quotation.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>How long does it take to launch?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  The timeline depends on the size of your website, the
+                  functionality required and how quickly we receive your content
+                  and feedback. We'll agree on a timeline before development
+                  begins.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>What happens if I cancel my subscription?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  Cancellation terms, website access, hosting arrangements and
+                  ownership of the website will be clearly explained in your
+                  service agreement before you subscribe.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Are there any hidden charges?</span>
+                <i data-lucide="plus"></i>
+              </button>
+
+              <div class="faq-answer">
+                <p>
+                  Your agreed subscription price and any additional costs will
+                  be communicated upfront. Third-party services, domain
+                  registration and work outside your plan may incur separate
+                  charges.
+                </p>
+              </div>
+            </article>
           </div>
         </div>
+      </section>
 
-        <!-- RIGHT: PROJECT ENQUIRY FORM -->
-        <div class="contact-form-card">
-          <div class="form-heading">
-            <h3>Tell me about your project.</h3>
-            <p>Fill in the details below and I'll get back to you.</p>
+      <!-- CONTACT SECTION -->
+      <section class="contact-section container" id="contact">
+        <div class="contact-cta">
+          <span class="section-label">07 / LET'S GET STARTED</span>
+
+          <h2>
+            Your next website
+            <span>starts here.</span>
+          </h2>
+
+          <p>
+            Tell us a little about your business and what you need. We'll take
+            it from there.
+          </p>
+
+          <a href="mailto:info.anth0ny.waas@gmail.com" class="contact-email">
+            Prefer email? Get in touch
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <div class="contact-form-heading">
+            <h3>Tell us about your project.</h3>
+            <p>Fill in the details below and we'll be in touch.</p>
           </div>
 
           <form
             id="contact-form"
             action="https://formspree.io/f/xyeeanzq"
             method="POST"
-            class="contact-form"
           >
+            <div
+              class="selected-plan-display"
+              id="selected-plan-display"
+              hidden
+            >
+              <span>SELECTED PLAN</span>
+              <strong id="selected-plan-name"></strong>
+            </div>
+
             <div class="form-row">
               <div class="form-group">
-                <label for="full-name">Full name</label>
+                <label for="name">Your name</label>
                 <input
                   type="text"
-                  id="full-name"
+                  id="name"
                   name="name"
-                  placeholder="Your name"
-                  autocomplete="name"
+                  placeholder="John Doe"
                   required
                 />
               </div>
@@ -429,105 +877,70 @@
                   type="email"
                   id="email"
                   name="email"
-                  placeholder="you@example.com"
-                  autocomplete="email"
+                  placeholder="john@business.com"
                   required
                 />
               </div>
             </div>
 
-            <div class="form-row">
-              <div class="form-group">
-                <label for="project-type">Project type</label>
-                <select id="project-type" name="project_type" required>
-                  <option value="" disabled selected>Select a project</option>
-                  <option value="Business website">Business website</option>
-                  <option value="Portfolio website">Portfolio website</option>
-                  <option value="Landing page">Landing page</option>
-                  <option value="Website redesign">Website redesign</option>
-                  <option value="Other">Other</option>
-                </select>
-              </div>
+            <input type="hidden" name="plan" id="selected-plan" value="" />
 
-              <div class="form-group">
-                <label for="budget">Estimated budget</label>
-                <select id="budget" name="budget">
-                  <option value="" disabled selected>Select a range</option>
-                  <option value="Below ₦50,000">Below ₦50,000</option>
-                  <option value="₦50,000 - ₦100,000">₦50,000 - ₦100,000</option>
-                  <option value="₦100,000 - ₦250,000">
-                    ₦100,000 - ₦250,000
-                  </option>
-                  <option value="₦250,000+">₦250,000+</option>
-                  <option value="Not sure yet">Not sure yet</option>
-                </select>
-              </div>
-            </div>
+            <input
+              type="hidden"
+              name="management"
+              id="selected-management"
+              value="Monthly management"
+            />
 
             <div class="form-group">
-              <label for="project-details">Tell me about your project</label>
+              <label for="message">Tell us about your business</label>
+
               <textarea
-                id="project-details"
+                id="message"
                 name="message"
                 rows="5"
-                placeholder="What are you looking to build?"
+                placeholder="What does your business do, and what would you like your website to achieve?"
                 required
               ></textarea>
             </div>
 
-            <button type="submit" class="form-submit">
-              Send enquiry <span>↗</span>
+            <button type="submit" class="button form-submit">
+              Send enquiry
+              <i data-lucide="arrow-up-right"></i>
             </button>
 
-            <p class="form-note">
-              I'll review your enquiry and get back to you by email.
-            </p>
-
-            <p
-              class="form-status"
-              id="form-status"
-              role="status"
-              aria-live="polite"
-            ></p>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
           </form>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <footer class="footer">
-      <div class="footer-content container">
-        <a href="#home" class="footer-brand"> ANTHONY<span>.</span> </a>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <a href="#home" class="brand footer-brand" aria-label="Ascension home">
+          <svg
+            class="brand-icon"
+            viewBox="0 0 100 72"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M0 72 H100 V0 H70 V30 H40 V50 H0 Z" />
+          </svg>
+        </a>
 
-        <p>Building thoughtful digital experiences.</p>
+        <p>Websites made simpler.</p>
 
-        <div class="footer-links">
-          <a href="#home">Home</a>
-          <a href="#work">Work</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
+        <div class="footer-legal-links">
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/terms-of-service.html">Terms of Service</a>
+          <a href="/cookie-policy.html">Cookie Policy</a>
         </div>
 
-        <div class="footer-socials">
-          <a
-            href="https://github.com/anthax"
-            target="_blank"
-            rel="noopener noreferrer"
-            >GitHub ↗</a
-          >
-          <a
-            href="https://www.linkedin.com/in/anthony-ogunsola "
-            target="_blank"
-            rel="noopener noreferrer"
-            >LinkedIn ↗</a
-          >
-        </div>
-      </div>
-
-      <div class="footer-bottom container">
-        <span>© 2026 Anthony. All rights reserved.</span>
-        <a href="#home">BACK TO TOP ↑</a>
+        <span>© <span id="current-year"></span> ASCENSION</span>
       </div>
     </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="/portfolio/js/script.js"></script>
   </body>
 </html>
